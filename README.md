@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Seunghyun Jung
 
-I work with game engineering and 3D modeling, and I'm expanding into financial data analysis.
+I work with game engineering and 3D modeling, and I’m expanding into  data analysis.
 
 ---
 
