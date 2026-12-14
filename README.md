@@ -1,6 +1,6 @@
 ### 👋 Hi, I'm Seunghyun Jung
 
-I work with game engineering and 3D modeling, and I’m expanding into  data analysis.
+I have gained experience in the entire game development process, from planning and programming to art, and I am now expanding my skills into data analysis.
 
 ---
 
